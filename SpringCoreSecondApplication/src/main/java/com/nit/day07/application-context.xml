@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:jee="http://www.springframework.org/schema/jee"
+	xsi:schemaLocation="
+http://www.springframework.org/schema/beans
+http://www.springframework.org/schema/beans/spring-beans.xsd
+http://www.springframework.org/schema/jee
+http://www.springframework.org/schema/jee/spring-jee.xsd">
+	<!-- bean definitions here -->
+	
+	<bean id="emp" class="com.nit.day07.Employee">
+		<!-- setter injection 
+		<property name="Id" value="101"></property>
+		<property name="Ename" value="Jivan"></property>
+		<property name="Emp_dept" value="Manager"></property>
+	-->
+	
+		<!-- Constructor Injection -->
+		<constructor-arg value="2020"></constructor-arg>
+		<constructor-arg value="Ajay"></constructor-arg>
+		<constructor-arg value="Manager"></constructor-arg>
+	</bean>
+</beans>
+
