@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:util="http://www.springframework.org/schema/util"
+	xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd
+        http://www.springframework.org/schema/util http://www.springframework.org/schema/util/spring-util.xsd"> <!-- bean definitions here -->
+	<bean id="stud" class="com.nit.day07.Student">
+		<!-- setter injection -->
+		<property name="rollNo" value="51"></property>
+		<property name="sname" value="Ansh"></property>
+		<property name="course" value="Java Full Stack"></property>
+
+
+		<!-- constructor injection <constructor-arg value="999"></constructor-arg> 
+			<constructor-arg value="Sunny"></constructor-arg> <constructor-arg value=""></constructor-arg> -->
+	</bean>
+	<bean id="stud1" class="com.nit.day07.Student">
+		<property name="rollNo" value="51" />
+		<property name="sname" value="Ansh" />
+		<property name="course" value="Java Full Stack" />
+	</bean>
+
+	<bean id="stud2" class="com.nit.day07.Student">
+		<property name="rollNo" value="52" />
+		<property name="sname" value="Rahul" />
+		<property name="course" value="Python" />
+	</bean>
+
+	<bean id="stud3" class="com.nit.day07.Student">
+		<property name="rollNo" value="53" />
+		<property name="sname" value="Amit" />
+		<property name="course" value="Java" />
+	</bean>
+</beans>
