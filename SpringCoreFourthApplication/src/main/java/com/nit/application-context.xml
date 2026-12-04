@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:jee="http://www.springframework.org/schema/jee"
+	xsi:schemaLocation="
+http://www.springframework.org/schema/beans
+http://www.springframework.org/schema/beans/spring-beans.xsd
+http://www.springframework.org/schema/jee
+http://www.springframework.org/schema/jee/spring-jee.xsd">
+	<!-- bean definitions here -->
+	
+	<!-- Setter Injection 
+	<bean id="studentResume" class="com.nit.Resume">
+		<property name="degree" value="B.Tech"></property>
+		<property name="experience" value="1"></property>
+	</bean>
+	
+	<bean id="studentData" class="com.nit.Student">
+		<property name="name" value="Mohan"></property>
+		<property name="id" value="101"></property>
+		<property name="address" value="Hyd"></property>
+		<property name="resume" ref="studentResume"></property>
+	</bean>
+	-->
+	
+	<!-- Constructor Injection -->
+	<bean id="studentResume" class="com.nit.Resume">
+		<constructor-arg value="B.Tech"></constructor-arg>
+		<constructor-arg value="1"></constructor-arg>
+	</bean>
+	
+	<bean id="studentData" class="com.nit.Student">
+		<constructor-arg value="Mohan"></constructor-arg>
+		<constructor-arg value="9090"></constructor-arg>
+		<constructor-arg value="Pune"></constructor-arg>
+		<constructor-arg ref="studentResume"></constructor-arg>
+	</bean>
+</beans>
