@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- Address Bean -->
+    <bean id="studentAddress" class="com.nit.Address">
+
+        <constructor-arg value="101"/>
+        <constructor-arg value="25AAA"/>
+        <constructor-arg value="Hyderabad"/>
+        <constructor-arg value="Telangana"/>
+        <constructor-arg value="443001"/>
+
+    </bean>
+
+    <!-- Student Bean -->
+    <bean id="studentData" class="com.nit.Student">
+
+        <constructor-arg value="Mohan"/>
+        <constructor-arg value="3519"/>
+
+        <constructor-arg value="61"/>
+        <constructor-arg value="22"/>
+        <constructor-arg value="76"/>
+        <constructor-arg value="52"/>
+        <constructor-arg value="97"/>
+
+        <!-- Reference Type Injection -->
+        <constructor-arg ref="studentAddress"/>
+
+    </bean>
+
+</beans>
