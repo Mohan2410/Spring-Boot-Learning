@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:jee="http://www.springframework.org/schema/jee"
+	xsi:schemaLocation="
+http://www.springframework.org/schema/beans
+http://www.springframework.org/schema/beans/spring-beans.xsd
+http://www.springframework.org/schema/jee
+http://www.springframework.org/schema/jee/spring-jee.xsd">
+	<!-- bean definitions here -->
+	
+	
+	<!-- Setter Injection 
+	<bean id="employeeAddress" class="com.mohan.spring_boot_learning.day05.Address">
+		<property name="city" value="JK"></property>
+		<property name="pincode" value="443103"></property>
+	</bean>
+	
+	<bean id="employeeData" class="com.mohan.spring_boot_learning.day05.Employee">
+		<property name="empId" value="9356"></property>
+		<property name="empName" value="Jivan"></property>
+		<property name="salary" value="10000.00"></property>
+		<property name="address" ref="employeeAddress"></property>
+	</bean>
+	-->
+	
+	<!-- Constructor Injection -->
+	<bean id="employeeAddress" class="com.mohan.spring_boot_learning.day05.Address">
+		<constructor-arg value="MP"></constructor-arg>
+		<constructor-arg value="443102"></constructor-arg>
+	</bean>
+	
+	<bean id="employeeData" class="com.mohan.spring_boot_learning.day05.Employee">
+		<constructor-arg value="901016"></constructor-arg>
+		<constructor-arg value="ANSH"></constructor-arg>
+		<constructor-arg value="50000.27"></constructor-arg>
+		<constructor-arg ref="employeeAddress"></constructor-arg>
+	</bean>
+</beans>
+
