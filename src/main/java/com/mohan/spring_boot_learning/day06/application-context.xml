@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+       
+       <!-- COnstructor Injection -->
+       <bean id="studentAddress" class="com.mohan.spring_boot_learning.day06.Address">
+       		<constructor-arg value="3517"></constructor-arg>
+       		<constructor-arg value="12-AB"></constructor-arg>
+       		<constructor-arg value="Pune"></constructor-arg>
+       		<constructor-arg value="Maharashtra"></constructor-arg>
+       		<constructor-arg value="443103"></constructor-arg>
+       
+       </bean>
+       <bean id="studentData" class="com.mohan.spring_boot_learning.day06.Student">
+       <constructor-arg value="Ajay"></constructor-arg>
+       <constructor-arg value="101"></constructor-arg>
+       
+       <constructor-arg value="86"></constructor-arg>
+       <constructor-arg value="99"></constructor-arg>
+       <constructor-arg value="54"></constructor-arg>
+       <constructor-arg value="76"></constructor-arg>
+       <constructor-arg value="87"></constructor-arg>
+       
+       <constructor-arg ref="studentAddress"></constructor-arg>
+       </bean>
+</beans>
