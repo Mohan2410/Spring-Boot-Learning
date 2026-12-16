@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:jee="http://www.springframework.org/schema/jee"
+	xsi:schemaLocation="
+http://www.springframework.org/schema/beans
+http://www.springframework.org/schema/beans/spring-beans.xsd
+http://www.springframework.org/schema/jee
+http://www.springframework.org/schema/jee/spring-jee.xsd">
+
+	
+	<!-- byType injection -->
+	<!-- *************************************** -->
+	<bean id="intelChip" class="com.mohan.spring_boot_learning.day11.Chip" >
+		<property name="producer" value="Intel"></property>
+		<property name="power" value="Low"></property>
+	</bean>
+	
+	<bean id="amdChip" class="com.mohan.spring_boot_learning.day11.Chip" autowire-candidate="false">
+		<property name="producer" value="amd Ryzen"></property>
+		<property name="power" value="Medium"></property>
+	</bean>
+	
+	<bean id="robot1" class="com.mohan.spring_boot_learning.day11.Robot" autowire="byType">
+	</bean>
+
+</beans>
