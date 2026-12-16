@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:jee="http://www.springframework.org/schema/jee"
+	xsi:schemaLocation="
+http://www.springframework.org/schema/beans
+http://www.springframework.org/schema/beans/spring-beans.xsd
+http://www.springframework.org/schema/jee
+http://www.springframework.org/schema/jee/spring-jee.xsd">
+
+	<bean id="qualification"
+		class="com.mohan.spring_boot_learning.day12.Qualification">
+		<property name="stream" value="Science"></property>
+		<property name="subject">
+			<list>
+				<value>Math</value>
+				<value>Physics</value>
+				<value>Chemistry</value>
+				<value>English</value>
+				<value>PhysicalEducation</value>
+			</list>
+		</property>
+		<property name="intermidiate" value="true"></property>
+	</bean>
+	
+	<bean id="resume" class="com.mohan.spring_boot_learning.day12.Resume">
+		<property name="designation" value="B.Tech"></property>
+		<property name="passoutYear">
+			<map>
+				<entry key="b.tech" value="2026"></entry>
+			</map>
+		</property>
+	</bean>
+	
+	<bean id="student" class="com.mohan.spring_boot_learning.day12.Student" autowire="constructor">
+		<property name="name" value="Mohan"></property>
+		<property name="id" value="9356"></property>
+		<property name="address" value="Hydrabad"></property>
+		<property name="marks" value="35.50"></property>
+	</bean>
+</beans>
