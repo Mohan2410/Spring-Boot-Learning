@@ -9,7 +9,7 @@ http://www.springframework.org/schema/jee
 http://www.springframework.org/schema/jee/spring-jee.xsd">
 	
 	<bean id="emp" class="com.mohan.spring_boot_learning.day13.Employee">
-		<!-- <property name="eId" value="101"></property>
-		<property name="eName" value="Mohan"></property> -->
+	<property name="eId" value="101"></property>
+		<property name="eName" value="Mohan"></property> 
 	</bean>
 </beans>
