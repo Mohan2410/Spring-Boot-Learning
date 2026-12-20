@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:jee="http://www.springframework.org/schema/jee"
+	xsi:schemaLocation="
+http://www.springframework.org/schema/beans
+http://www.springframework.org/schema/beans/spring-beans.xsd
+http://www.springframework.org/schema/jee
+http://www.springframework.org/schema/jee/spring-jee.xsd">
+		
+		<!-- true -->
+		<bean id="a" class="com.mohan.spring_boot_learning.day15.A" scope="singleton">
+		
+		</bean> 
+		
+		<!-- false -->
+		<!-- <bean id="a" class="com.mohan.spring_boot_learning.day15.A" scope="prototype">
+		
+		</bean> -->
+		
+		
+		<!-- request and session only used with the web application -->
+		<!-- <bean id="a" class="com.mohan.spring_boot_learning.day15.A" scope="request">
+		
+		</bean>
+		
+		<bean id="a" class="com.mohan.spring_boot_learning.day15.A" scope="session">
+		
+		</bean> -->
+</beans>
