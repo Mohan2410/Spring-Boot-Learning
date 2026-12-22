@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:jee="http://www.springframework.org/schema/jee"
+	xsi:schemaLocation="
+http://www.springframework.org/schema/beans
+http://www.springframework.org/schema/beans/spring-beans.xsd
+http://www.springframework.org/schema/jee
+http://www.springframework.org/schema/jee/spring-jee.xsd">
+	
+	<bean id="Battery" class="com.mohan.spring_boot_learning.day16.Battery">
+		<property name="batteryType" value="Full"></property>
+		<property name="capacity" value="100"></property>
+	</bean>
+	
+	<bean id="mobile" class="com.mohan.spring_boot_learning.day16.Mobile" autowire="byType">
+		<property name="mobileName" value="Samsung"></property>
+		<property name="mobilePrice" value="50000"></property>
+		
+	</bean>
+</beans>
