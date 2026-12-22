@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:jee="http://www.springframework.org/schema/jee"
+	xsi:schemaLocation="
+http://www.springframework.org/schema/beans
+http://www.springframework.org/schema/beans/spring-beans.xsd
+http://www.springframework.org/schema/jee
+http://www.springframework.org/schema/jee/spring-jee.xsd">
+	
+	
+	<bean id="c" class="com.mohan.spring_boot_learning.day17.C">
+		<constructor-arg ref="a"></constructor-arg>
+	</bean>	
+	
+	<bean id="b" class="com.mohan.spring_boot_learning.day17.B">
+		<constructor-arg ref="c"></constructor-arg>
+	</bean>
+	
+	<bean id="a" class="com.mohan.spring_boot_learning.day17.A">
+		<constructor-arg ref="b"></constructor-arg>
+	</bean>	
+	
+</beans>
