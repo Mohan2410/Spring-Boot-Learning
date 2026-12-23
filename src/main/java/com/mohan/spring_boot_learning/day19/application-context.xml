@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:jee="http://www.springframework.org/schema/jee"
+	xsi:schemaLocation="
+http://www.springframework.org/schema/beans
+http://www.springframework.org/schema/beans/spring-beans.xsd
+http://www.springframework.org/schema/jee
+http://www.springframework.org/schema/jee/spring-jee.xsd">
+	
+	<bean id="faculty1" class="com.mohan.spring_boot_learning.day19.Faculty">
+		<property name="facultyId" value="101"></property>
+		<property name="facultyName" value="HK"></property>
+		<property name="specialization" value="Java Trainer"></property>
+	</bean>
+	
+	<bean id="faculty2" class="com.mohan.spring_boot_learning.day19.Faculty">
+		<property name="facultyId" value="102"></property>
+		<property name="facultyName" value="Kishan"></property>
+		<property name="specialization" value="Advance Java Trainer"></property>
+	</bean>
+	
+	<bean id="faculty3" class="com.mohan.spring_boot_learning.day19.Faculty">
+		<property name="facultyId" value="103"></property>
+		<property name="facultyName" value="Prashant Sir"></property>
+		<property name="specialization" value="Spring BootTrainer"></property>
+	</bean>
+
+	<bean id="clg"
+		class="com.mohan.spring_boot_learning.day19.College">
+		<property name="collegeName" value="SSGMCE"></property>
+		<property name="studentNames">
+			<list>
+				<value>Mohan</value>
+				<value>Ansh</value>
+				<value>Sopya</value>
+				<value>Bittya</value>
+			</list>
+		</property>
+		<property name="courses">
+			<set>
+				<value>Java Full Stack</value>
+				<value>UI Full Stack</value>
+				<value>Python Full Stack</value>
+				<value>C# Full Stack</value>
+			</set>
+		</property>
+		<property name="facultyDetails">
+			<map>
+				<entry key="HK" value-ref="faculty1" />
+				<entry key="Kishan" value-ref="faculty2" />
+				<entry key="Prashant" value-ref="faculty3" />
+			</map>
+		</property>
+	</bean>
+</beans>
