@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:jee="http://www.springframework.org/schema/jee"
+	xsi:schemaLocation="
+http://www.springframework.org/schema/beans
+http://www.springframework.org/schema/beans/spring-beans.xsd
+http://www.springframework.org/schema/jee
+http://www.springframework.org/schema/jee/spring-jee.xsd">
+
+		
+		<bean id="product1" class="com.mohan.spring_boot_learning.day21.Product">
+			<property name="productId" value="1010"></property>
+			<property name="productName" value="Laptop"></property>
+			<property name="price" value="55000"></property>
+		</bean>
+		<bean id="product2" class="com.mohan.spring_boot_learning.day21.Product">
+			<property name="productId" value="1020"></property>
+			<property name="productName" value="USB Port"></property>
+			<property name="price" value="500"></property>
+		</bean>
+		<bean id="product3" class="com.mohan.spring_boot_learning.day21.Product">
+			<property name="productId" value="1030"></property>
+			<property name="productName" value="Charger"></property>
+			<property name="price" value="1500"></property>
+		</bean>
+		
+		<bean id="supplier1" class="com.mohan.spring_boot_learning.day21.Supplier">
+			<property name="suplierId" value="001"></property>
+			<property name="supplierName" value="Mohan Gawande"></property>
+			<property name="price" value="88888"></property>
+		</bean>
+		
+		<bean id="supplier2" class="com.mohan.spring_boot_learning.day21.Supplier">
+			<property name="suplierId" value="002"></property>
+			<property name="supplierName" value="Ajay Gawande"></property>
+			<property name="price" value="99999"></property>
+		</bean>
+		
+		<bean id="supplier3" class="com.mohan.spring_boot_learning.day21.Supplier">
+			<property name="suplierId" value="003"></property>
+			<property name="supplierName" value="Jivan Gawande"></property>
+			<property name="price" value="99999"></property>
+		</bean>
+		
+		<bean id="shoppingStore" class="com.mohan.spring_boot_learning.day21.ShoppingStore">
+			<constructor-arg value="Mohan General Store"></constructor-arg>
+			
+			<constructor-arg>
+				<list>
+					<ref bean="product1"/>
+					<ref bean="product2"/>
+					<ref bean="product3"/>
+				</list>
+			</constructor-arg>
+			
+			<constructor-arg>
+				<set>
+					<value>UPI</value>
+					<value>Credit Card</value>
+					<value>Google Pay</value>
+					<value>Phone Pay</value>
+					<value>Cash On Delivery</value>
+				</set>
+			</constructor-arg>
+			
+			<constructor-arg>
+				<map>
+					<entry key="Electronics" value-ref="supplier1"></entry>
+					<entry key="Mobiles" value-ref="supplier2"></entry>
+					<entry key="Acessories" value-ref="supplier3"></entry>
+				</map>
+			</constructor-arg>
+		</bean>
+		
+		<!-- <bean id="product" class="com.mohan.spring_boot_learning.day21.Product">
+			<property name="productId" ></property>
+		</bean> -->
+</beans>
