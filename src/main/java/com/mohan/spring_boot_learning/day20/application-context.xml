@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xmlns:jee="http://www.springframework.org/schema/jee"
+	xsi:schemaLocation="
+http://www.springframework.org/schema/beans
+http://www.springframework.org/schema/beans/spring-beans.xsd
+http://www.springframework.org/schema/jee
+http://www.springframework.org/schema/jee/spring-jee.xsd">
+
+	<bean id="doctor1" class="com.mohan.spring_boot_learning.day20.Doctor">
+		<property name="doctorId" value="101"></property>
+		<property name="doctorName" value="Dr. Mahjan"></property>
+		<property name="specialization" value="MD"></property>
+		<property name="consultationFee" value="500"></property>
+	</bean>
+	
+	<bean id="doctor2" class="com.mohan.spring_boot_learning.day20.Doctor">
+		<property name="doctorId" value="102"></property>
+		<property name="doctorName" value="Dr. Naphade"></property>
+		<property name="specialization" value="MBBs"></property>
+		<property name="consultationFee" value="100"></property>
+	</bean>
+	
+	<bean id="doctor3" class="com.mohan.spring_boot_learning.day20.Doctor">
+		<property name="doctorId" value="103"></property>
+		<property name="doctorName" value="Dr. Manish"></property>
+		<property name="specialization" value="Surgan"></property>
+		<property name="consultationFee" value="500000"></property>
+	</bean>
+	<bean id="hospital" class="com.mohan.spring_boot_learning.day20.Hospital">
+		<property name="hospitalName" value="P.D Hospital"></property>
+		<property name="departments">
+			<list>
+				<value>Operation</value>
+				<value>Blood Check</value>
+				<value>Neuro Surgan</value>
+				<value>MBBS</value>
+				<value>Dentist</value>
+			</list>
+		</property>
+		
+		<property name="facilities">
+			<set>
+				<value>ICU</value>
+				<value>Emergency Service</value>
+				<value>Blood Bank</value>
+				<value>Ambulance</value>
+				<value>X-Ray</value>
+				<value>MRI</value>
+			</set>
+		</property>
+		
+		<property name="doctorDetails">
+			<map>
+				<entry key="Dr. Mahjan" value-ref="doctor1"></entry>
+				<entry key="Dr. Naphade" value-ref="doctor2"></entry>
+				<entry key="Dr. Manish" value-ref="doctor3"></entry>
+			</map>
+		</property>
+	</bean>
+</beans>
